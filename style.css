@@ -464,14 +464,6 @@ a {
 ========================= */
 
 .aircraft,
-.united232 {
-    background-image: url("images/united_232/DC110.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-
 .equations {
     background:
         repeating-linear-gradient(
@@ -498,6 +490,14 @@ a {
 
 .qantas {
     background-image: url("images/qantas_72/cover.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.united232 {
+    background-image: url("images/united_232/DC10.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
