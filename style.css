@@ -458,15 +458,13 @@ a {
 ========================= */
 
 .aircraft,
-.raptor {
-    background:
-        linear-gradient(
-            145deg,
-            #a46d4e,
-            #172630 55%,
-            #060b0e
-        );
+.united232 {
+    background-image: url("images/united_232/DC110.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+
 
 .equations {
     background:
