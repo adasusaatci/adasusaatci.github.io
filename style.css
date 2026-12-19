@@ -600,7 +600,8 @@ a {
 
 /* Normal article text */
 
-.article p {
+.article p 
+.article li {
     font-family: "Libre Caslon Display", serif;
 
     font-size: 19px;
