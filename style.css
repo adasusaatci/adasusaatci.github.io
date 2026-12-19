@@ -23,7 +23,13 @@ a {
     text-decoration: none;
 }
 
-
+.article-list li {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
 /* =========================
    NAVIGATION
 ========================= */
